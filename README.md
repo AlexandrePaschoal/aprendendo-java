@@ -3,6 +3,8 @@ Repositório criado para documentar minha jornada de aprendizado em **Java**, re
 
 O objetivo deste repositório é documentar exercícios feitos em sala e acompanhar minha evolução de forma organizada, registrando desde os fundamentos da linguagem até conceitos de **Programação Orientada a Objetos, Estruturas de Dados e Manipulação de Arquivos**.
 
+> **Nota:** Este projeto é focado na execução via linha de comando (CLI). Todos os exercícios são executados diretamente no terminal e não possuem interface gráfica (GUI).
+
 ---
 
 ## 📚 Conteúdo
