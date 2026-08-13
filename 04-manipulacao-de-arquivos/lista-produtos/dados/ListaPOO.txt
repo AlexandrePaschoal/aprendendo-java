@@ -1,0 +1,5 @@
+01 Teclado Mecanico                19990  15 1
+02 Mouse Gamer                     07990  30 2
+03 Headset Gamer                   24990  10 3
+04 Monitor 24 Polegadas            89990  08 1
+05 Webcam Full HD                  15990  20 2
